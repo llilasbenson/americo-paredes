@@ -11,7 +11,356 @@
           "bold": true
         },
         {
-          "text": ". "
+          "text": ". In the "
+        },
+        {
+          "text": "Index",
+          "link": "https://llilasbenson.github.io/americo-paredes/tags/"
+        },
+        {
+          "text": " you can see all the tags in the project and how they might co-exist or relate to each other, and where in the interviews they occur. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The index can be found listed on the home page table of contents, or accessed from any page by opening the menu in the top left-hand corner and navigating to "
+        },
+        {
+          "text": "Index",
+          "italic": true
+        },
+        {
+          "text": " at the bottom of the menu."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ toc - index ] [ Index - menu ]"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In the index, you can click on any tag and it will open a page where all the instances of that tag within the project are shown. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ index - page ]"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Hovering over an instance will show the transcript and timecode of the instance. To open the interview to that instance, select the play button on the left of the interview title."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ index - hover ]"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In the example below, the video opened to 05:34, because that is the first instance of that tag in that interview segment."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ tag - player ]"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "If you select the back arrow after viewing a specific tag from the index, it will take you to the Tag Group page of that tag. Here you can see all the tags within that tag group, across all interview segments. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ back - tag group ] "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ group page ]"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Clicking on the tags listed under the Tag Group label will create filter, you can select multiple to see only instances of the selected tags. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ tag filter ]"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Similarly, selecting the back arrow again will take you to the "
+        },
+        {
+          "text": "Tag Groups used in Events",
+          "italic": true,
+          "link": "https://llilasbenson.github.io/americo-paredes/tags/detail/"
+        },
+        {
+          "text": " sub-page, where you can see all tag groups and filter by selecting tag groups listed. This can also be opened by clicking on "
+        },
+        {
+          "text": "View Details",
+          "bold": true
+        },
+        {
+          "text": " on the main Index page."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[ tag group filter]"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Here, the View Details button will take you to the tag group page for the tag group you are viewing. In this example, that button would take us to the Environment tag group page. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     }
@@ -24,6 +373,6 @@
   "slug": "how-to-use-tags",
   "created_at": "2026-12-14T22:23:30.354Z",
   "created_by": "luzgonz-glitch",
-  "updated_at": "2026-12-14T22:28:42.569Z",
+  "updated_at": "2026-12-14T23:02:32.767Z",
   "updated_by": "luzgonz-glitch"
 }

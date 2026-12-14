@@ -182,8 +182,17 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "TABLE OF CONTENTS   ",
+          "text": "TABLE OF CONTENTS ",
           "textSize": "heading-three"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "textSize": "heading-three",
+          "text": ""
         },
         {
           "type": "link",
@@ -216,6 +225,14 @@
         },
         {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "How to use Tags"
         }
       ]
     },
@@ -407,7 +424,7 @@
   "created_at": "2026-05-19T20:43:26.867Z",
   "created_by": "llilasbenson",
   "title": "Interviews with Américo Paredes",
-  "updated_at": "2026-07-16T15:19:01.853Z",
+  "updated_at": "2026-12-14T22:26:57.211Z",
   "updated_by": "luzgonz-glitch",
   "autogenerate": {
     "enabled": false,

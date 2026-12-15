@@ -89,7 +89,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "[ index - page ]"
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/aydkifcnb3yicg53f7wvcfy8pyi34oxp.png",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 80
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -153,7 +171,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "[ tag - player ]"
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/aap0sk3khzw60fwucazx6asub8q5mkyx.png",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 80
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -201,7 +237,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "[ group page ]"
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/xwqipjd368j8mvze21y9sq4f0u03sewl.png",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 80
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -277,10 +331,20 @@
       ]
     },
     {
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/mdtl311sl7df330st985hg0hq0nxiuwm.png",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 80
+    },
+    {
       "type": "paragraph",
       "children": [
         {
-          "text": "[ tag group filter]"
+          "text": ""
         }
       ]
     },
@@ -373,6 +437,6 @@
   "slug": "how-to-use-tags",
   "created_at": "2026-12-14T22:23:30.354Z",
   "created_by": "luzgonz-glitch",
-  "updated_at": "2026-12-14T23:02:32.767Z",
+  "updated_at": "2026-12-15T23:48:20.777Z",
   "updated_by": "luzgonz-glitch"
 }

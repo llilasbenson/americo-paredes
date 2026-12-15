@@ -57,9 +57,28 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "[ toc - index ] [ Index - menu ]"
+          "text": "[ toc - index ] "
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/muupmmnwihxmbgdzmpfwbbya9rtdvk31.png",
+      "caption": "Menu icon",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 30
     },
     {
       "type": "paragraph",
@@ -139,7 +158,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "[ index - hover ]"
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/a07ehqzqtwbacajbd287tem94cnjbemr.png",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 60
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -221,17 +258,19 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "[ back - tag group ] "
+          "text": ""
         }
       ]
     },
     {
-      "type": "paragraph",
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/jbh0pfdhvs66g6q6arrbwskgrf1cn93o.png",
       "children": [
         {
           "text": ""
         }
-      ]
+      ],
+      "scale": 50
     },
     {
       "type": "paragraph",
@@ -287,7 +326,25 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "[ tag filter ]"
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://utexas.box.com/shared/static/znzjnhv50ygodbg9ohnnsuvp10qw4iui.png",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "scale": 50
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -437,6 +494,6 @@
   "slug": "how-to-use-tags",
   "created_at": "2026-12-14T22:23:30.354Z",
   "created_by": "luzgonz-glitch",
-  "updated_at": "2026-12-15T23:48:20.777Z",
+  "updated_at": "2026-12-15T23:52:24.205Z",
   "updated_by": "luzgonz-glitch"
 }

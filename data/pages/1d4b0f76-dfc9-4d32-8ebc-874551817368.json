@@ -84,23 +84,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "In the index, you can click on any tag and it will open a page where all the instances of that tag within the project are shown. "
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -134,23 +118,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "Hovering over an instance will show the transcript and timecode of the instance. To open the interview to that instance, select the play button on the left of the interview title."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -184,23 +152,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "In the example below, the video opened to 05:34, because that is the first instance of that tag in that interview segment."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -234,23 +186,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "If you select the back arrow after viewing a specific tag from the index, it will take you to the Tag Group page of that tag. Here you can see all the tags within that tag group, across all interview segments. "
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -494,6 +430,6 @@
   "slug": "how-to-use-tags",
   "created_at": "2026-12-14T22:23:30.354Z",
   "created_by": "luzgonz-glitch",
-  "updated_at": "2026-12-15T23:52:24.205Z",
+  "updated_at": "2026-12-15T23:53:26.416Z",
   "updated_by": "luzgonz-glitch"
 }
